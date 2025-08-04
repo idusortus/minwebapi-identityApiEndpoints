@@ -1,5 +1,5 @@
 # Non-JWT Identity API Endpoints
-
+- *Not* configured for Aspire
 - Add 'Authentication':'Bearer LONGTOKENSTRINGHERE' header to requests protected by RequireAuthorization()
 
   ## Migrations
