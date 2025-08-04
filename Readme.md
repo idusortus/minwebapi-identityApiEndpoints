@@ -15,7 +15,7 @@
   public sealed class AppDbContext(DbContextOptions<AppDbContext> options)
     : DbContext(options), IAppDbContext
 {
-    public DbSet<Quote> Quotes => throw new NotImplementedException();
+    public DbSet<Quote> Quotes {get; set;}
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
